@@ -1,1 +1,1 @@
-Welcome to the Media--T-cnica- wiki!
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0IhxixwdWt8_yH20t7xgz8kcRl29iAo5LEg&s)
